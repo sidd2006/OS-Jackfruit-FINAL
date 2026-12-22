@@ -2,6 +2,10 @@
 
 A C systems project that combines a multi-container supervisor, namespace-based process isolation, concurrent log collection, and a Linux kernel memory monitor.
 
+[![Jackfruit reads the ten-second CPU workload log for container exp2.](Screenshot%20from%202026-04-13%2015-02-28.png)](Screenshot%20from%202026-04-13%2015-02-28.png)
+
+`./engine logs exp2` retrieves the progress messages and final count from a recorded Linux run. [Run the container demo](#run-a-demonstration).
+
 **Stack:** C · Linux namespaces · pthreads · UNIX domain sockets · kernel modules · Make
 
 [Source](boilerplate) · [Project guide](project-guide.md) · [Build workflow](.github/workflows/submission-smoke.yml)
